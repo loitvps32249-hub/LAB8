@@ -22,3 +22,4 @@ jobs:
 
       - name: Build and run tests
         run: mvn test
+        working-directory: LAB8
